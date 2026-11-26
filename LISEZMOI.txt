@@ -1,0 +1,5 @@
+nexi - planning, focus, dev perso, motivation
+
+Utilisation : ouvre index.html dans ton navigateur. Tes donnees restent dans le navigateur.
+Hebergement (Netlify, GitHub Pages...) : mets index.html a la racine du site.
+Les notifications du navigateur demandent une adresse https ou localhost ; les alertes dans la page marchent partout.
